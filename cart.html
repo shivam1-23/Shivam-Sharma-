@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Your Cart</h1>
+    {% for item in cart_items %}
+        <p>{{ item.name }} - ₹{{ item.price }}</p>
+    {% endfor %}
+    <h3>Total: ₹{{ total }}</h3>
+    <a href="/clear_cart">Clear Cart</a>
+    <a href="/">Continue Shopping</a>
+{% endblock %} 
+:root {
+            --bg: #05060f;
+            --card: rgba(255,255,255,0.04);
+            --border: rgba(255,255,255,0.08);
+            --accent: #ff6b35;
+            --accent2: #ff3d77;
+            --text: #f0ece4;
+            --muted: rgba(240,236,228,0.45);
+        }
+        
+    body {
+            min-height: 100vh;
+            background: var(--bg);
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            overflow-x: hidden;}
